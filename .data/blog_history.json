@@ -431,7 +431,9 @@
     "f10decacce5c2430038b9d993b4fc038445b2d40",
     "46826094b42eef4e586702fa39ad97b43e86f47c",
     "05c659285010eb769b8267b0f7975d5d546046e8",
-    "385b810c6d27617204ad2412e145262aec52efb3"
+    "385b810c6d27617204ad2412e145262aec52efb3",
+    "cf04a38fd5fc5c14ebc35dbfad719ca1bea305b2",
+    "93afcf15c442dd663395b44cff0e85fb5da94c6d"
   ],
   "days": {
     "2026-04-05": [
@@ -1269,9 +1271,13 @@
     "2026-11-28": [
       "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre le fonctionnement d’un ransomware",
       "CYBERCRIMINALITÉ & ENQUÊTES - Étudier un phishing réel"
+    ],
+    "2026-11-29": [
+      "CYBERCRIMINALITÉ & ENQUÊTES - Détecter une fraude bancaire en ligne",
+      "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre les botnets"
     ]
   },
-  "cat_index": 432,
+  "cat_index": 434,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1704,8 +1710,8 @@
     "BLOCKCHAIN ET CRYPTO - Utiliser les stablecoins pour trading": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre le fonctionnement d’un ransomware": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Étudier un phishing réel": 1,
-    "CYBERCRIMINALITÉ & ENQUÊTES - Détecter une fraude bancaire en ligne": 0,
-    "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre les botnets": 0,
+    "CYBERCRIMINALITÉ & ENQUÊTES - Détecter une fraude bancaire en ligne": 1,
+    "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre les botnets": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Identifier une attaque par cheval de Troie": 0,
     "CYBERCRIMINALITÉ & ENQUÊTES - Décoder un malware simple": 0,
     "CYBERCRIMINALITÉ & ENQUÊTES - Enquêter sur un domaine suspect": 0,
@@ -3297,8 +3303,12 @@
     "CYBERCRIMINALITÉ & ENQUÊTES - Étudier un phishing réel": [
       "🚨 Phishing Réel : Plongez au Cœur d'une Cyberattaque !"
     ],
-    "CYBERCRIMINALITÉ & ENQUÊTES - Détecter une fraude bancaire en ligne": [],
-    "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre les botnets": [],
+    "CYBERCRIMINALITÉ & ENQUÊTES - Détecter une fraude bancaire en ligne": [
+      "🚨 Fraude bancaire : 7 signes cachés à détecter ABSOLUMENT !"
+    ],
+    "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre les botnets": [
+      "🧠 Botnets: Votre PC est-il un zombie ? Découvrez-le ici !"
+    ],
     "CYBERCRIMINALITÉ & ENQUÊTES - Identifier une attaque par cheval de Troie": [],
     "CYBERCRIMINALITÉ & ENQUÊTES - Décoder un malware simple": [],
     "CYBERCRIMINALITÉ & ENQUÊTES - Enquêter sur un domaine suspect": [],
