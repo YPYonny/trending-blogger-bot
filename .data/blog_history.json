@@ -435,7 +435,9 @@
     "cf04a38fd5fc5c14ebc35dbfad719ca1bea305b2",
     "93afcf15c442dd663395b44cff0e85fb5da94c6d",
     "4e549ba728265dc0c734135b3378b1772d6b2aa4",
-    "e4106e676aa4f5bade1b4babae157ae96f539650"
+    "e4106e676aa4f5bade1b4babae157ae96f539650",
+    "99f8adaaf218963721cf935571c26f68143f51d1",
+    "b8239ffc85ef4f04085e313ed217447062679a4e"
   ],
   "days": {
     "2026-04-05": [
@@ -1281,9 +1283,13 @@
     "2026-11-30": [
       "CYBERCRIMINALITÉ & ENQUÊTES - Identifier une attaque par cheval de Troie",
       "CYBERCRIMINALITÉ & ENQUÊTES - Décoder un malware simple"
+    ],
+    "2026-12-02": [
+      "CYBERCRIMINALITÉ & ENQUÊTES - Enquêter sur un domaine suspect",
+      "CYBERCRIMINALITÉ & ENQUÊTES - Identifier une campagne de spam"
     ]
   },
-  "cat_index": 436,
+  "cat_index": 438,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1720,8 +1726,8 @@
     "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre les botnets": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Identifier une attaque par cheval de Troie": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Décoder un malware simple": 1,
-    "CYBERCRIMINALITÉ & ENQUÊTES - Enquêter sur un domaine suspect": 0,
-    "CYBERCRIMINALITÉ & ENQUÊTES - Identifier une campagne de spam": 0,
+    "CYBERCRIMINALITÉ & ENQUÊTES - Enquêter sur un domaine suspect": 1,
+    "CYBERCRIMINALITÉ & ENQUÊTES - Identifier une campagne de spam": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre les attaques supply chain": 0,
     "CYBERCRIMINALITÉ & ENQUÊTES - Les forums clandestins de hackers": 0,
     "CYBERCRIMINALITÉ & ENQUÊTES - Analyse des ransomwares modernes": 0,
@@ -3321,8 +3327,12 @@
     "CYBERCRIMINALITÉ & ENQUÊTES - Décoder un malware simple": [
       "🕵️‍♂️ Malware simple : décryptez ses secrets en 5 min chrono !"
     ],
-    "CYBERCRIMINALITÉ & ENQUÊTES - Enquêter sur un domaine suspect": [],
-    "CYBERCRIMINALITÉ & ENQUÊTES - Identifier une campagne de spam": [],
+    "CYBERCRIMINALITÉ & ENQUÊTES - Enquêter sur un domaine suspect": [
+      "🚨 Domaine Suspect ? Démasquez la Cybermenace Cachée !"
+    ],
+    "CYBERCRIMINALITÉ & ENQUÊTES - Identifier une campagne de spam": [
+      "🚨 Cybercriminalité : déjouez le spam, la méthode secrète révélée !"
+    ],
     "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre les attaques supply chain": [],
     "CYBERCRIMINALITÉ & ENQUÊTES - Les forums clandestins de hackers": [],
     "CYBERCRIMINALITÉ & ENQUÊTES - Analyse des ransomwares modernes": [],
