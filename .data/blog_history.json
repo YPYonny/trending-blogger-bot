@@ -437,7 +437,9 @@
     "4e549ba728265dc0c734135b3378b1772d6b2aa4",
     "e4106e676aa4f5bade1b4babae157ae96f539650",
     "99f8adaaf218963721cf935571c26f68143f51d1",
-    "b8239ffc85ef4f04085e313ed217447062679a4e"
+    "b8239ffc85ef4f04085e313ed217447062679a4e",
+    "5ead344461adb710947b09c722d7348b696d76be",
+    "a7fd9b6ced6002cf37ba8a875756e2ecbd7b7319"
   ],
   "days": {
     "2026-04-05": [
@@ -1287,9 +1289,13 @@
     "2026-12-02": [
       "CYBERCRIMINALITÉ & ENQUÊTES - Enquêter sur un domaine suspect",
       "CYBERCRIMINALITÉ & ENQUÊTES - Identifier une campagne de spam"
+    ],
+    "2026-12-03": [
+      "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre les attaques supply chain",
+      "CYBERCRIMINALITÉ & ENQUÊTES - Les forums clandestins de hackers"
     ]
   },
-  "cat_index": 438,
+  "cat_index": 440,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1728,8 +1734,8 @@
     "CYBERCRIMINALITÉ & ENQUÊTES - Décoder un malware simple": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Enquêter sur un domaine suspect": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Identifier une campagne de spam": 1,
-    "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre les attaques supply chain": 0,
-    "CYBERCRIMINALITÉ & ENQUÊTES - Les forums clandestins de hackers": 0,
+    "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre les attaques supply chain": 1,
+    "CYBERCRIMINALITÉ & ENQUÊTES - Les forums clandestins de hackers": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Analyse des ransomwares modernes": 0,
     "CYBERCRIMINALITÉ & ENQUÊTES - Identifier les phishing sophistiqués": 0,
     "CYBERCRIMINALITÉ & ENQUÊTES - Techniques d’ingénierie sociale avancées": 0,
@@ -3333,8 +3339,12 @@
     "CYBERCRIMINALITÉ & ENQUÊTES - Identifier une campagne de spam": [
       "🚨 Cybercriminalité : déjouez le spam, la méthode secrète révélée !"
     ],
-    "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre les attaques supply chain": [],
-    "CYBERCRIMINALITÉ & ENQUÊTES - Les forums clandestins de hackers": [],
+    "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre les attaques supply chain": [
+      "🚨 Supply chain : l'angoisse absolue des RSSI en 2025"
+    ],
+    "CYBERCRIMINALITÉ & ENQUÊTES - Les forums clandestins de hackers": [
+      "🚨 Immersion inédite au cœur des forums clandestins de hackers"
+    ],
     "CYBERCRIMINALITÉ & ENQUÊTES - Analyse des ransomwares modernes": [],
     "CYBERCRIMINALITÉ & ENQUÊTES - Identifier les phishing sophistiqués": [],
     "CYBERCRIMINALITÉ & ENQUÊTES - Techniques d’ingénierie sociale avancées": [],
