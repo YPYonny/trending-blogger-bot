@@ -439,7 +439,9 @@
     "99f8adaaf218963721cf935571c26f68143f51d1",
     "b8239ffc85ef4f04085e313ed217447062679a4e",
     "5ead344461adb710947b09c722d7348b696d76be",
-    "a7fd9b6ced6002cf37ba8a875756e2ecbd7b7319"
+    "a7fd9b6ced6002cf37ba8a875756e2ecbd7b7319",
+    "ddecb80da4c5a99a97b57bf7ec07a20ae508a56f",
+    "87b76685206d352687afff3c9ae6b0f0bd7d0d24"
   ],
   "days": {
     "2026-04-05": [
@@ -1293,9 +1295,13 @@
     "2026-12-03": [
       "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre les attaques supply chain",
       "CYBERCRIMINALITÉ & ENQUÊTES - Les forums clandestins de hackers"
+    ],
+    "2026-12-04": [
+      "CYBERCRIMINALITÉ & ENQUÊTES - Analyse des ransomwares modernes",
+      "CYBERCRIMINALITÉ & ENQUÊTES - Identifier les phishing sophistiqués"
     ]
   },
-  "cat_index": 440,
+  "cat_index": 442,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1736,8 +1742,8 @@
     "CYBERCRIMINALITÉ & ENQUÊTES - Identifier une campagne de spam": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Comprendre les attaques supply chain": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Les forums clandestins de hackers": 1,
-    "CYBERCRIMINALITÉ & ENQUÊTES - Analyse des ransomwares modernes": 0,
-    "CYBERCRIMINALITÉ & ENQUÊTES - Identifier les phishing sophistiqués": 0,
+    "CYBERCRIMINALITÉ & ENQUÊTES - Analyse des ransomwares modernes": 1,
+    "CYBERCRIMINALITÉ & ENQUÊTES - Identifier les phishing sophistiqués": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Techniques d’ingénierie sociale avancées": 0,
     "CYBERCRIMINALITÉ & ENQUÊTES - Surveillance réseau pour enquêtes": 0,
     "CYBERCRIMINALITÉ & ENQUÊTES - Forensic sur systèmes compromis": 0,
@@ -3345,8 +3351,12 @@
     "CYBERCRIMINALITÉ & ENQUÊTES - Les forums clandestins de hackers": [
       "🚨 Immersion inédite au cœur des forums clandestins de hackers"
     ],
-    "CYBERCRIMINALITÉ & ENQUÊTES - Analyse des ransomwares modernes": [],
-    "CYBERCRIMINALITÉ & ENQUÊTES - Identifier les phishing sophistiqués": [],
+    "CYBERCRIMINALITÉ & ENQUÊTES - Analyse des ransomwares modernes": [
+      "🚨 Ransomwares modernes : le guide ultime pour survivre à l'attaque"
+    ],
+    "CYBERCRIMINALITÉ & ENQUÊTES - Identifier les phishing sophistiqués": [
+      "🚨 Phishing 2025 : Piégé ? Voici comment déjouer les arnaques !"
+    ],
     "CYBERCRIMINALITÉ & ENQUÊTES - Techniques d’ingénierie sociale avancées": [],
     "CYBERCRIMINALITÉ & ENQUÊTES - Surveillance réseau pour enquêtes": [],
     "CYBERCRIMINALITÉ & ENQUÊTES - Forensic sur systèmes compromis": [],
