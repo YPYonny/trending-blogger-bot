@@ -441,7 +441,9 @@
     "5ead344461adb710947b09c722d7348b696d76be",
     "a7fd9b6ced6002cf37ba8a875756e2ecbd7b7319",
     "ddecb80da4c5a99a97b57bf7ec07a20ae508a56f",
-    "87b76685206d352687afff3c9ae6b0f0bd7d0d24"
+    "87b76685206d352687afff3c9ae6b0f0bd7d0d24",
+    "d6271588701ffca4bf38ae0d1487a4f7dbeac1b5",
+    "83365b4b75e799a11af8322ca8b9d9c0df15c6d7"
   ],
   "days": {
     "2026-04-05": [
@@ -1299,9 +1301,13 @@
     "2026-12-04": [
       "CYBERCRIMINALITÉ & ENQUÊTES - Analyse des ransomwares modernes",
       "CYBERCRIMINALITÉ & ENQUÊTES - Identifier les phishing sophistiqués"
+    ],
+    "2026-12-05": [
+      "CYBERCRIMINALITÉ & ENQUÊTES - Techniques d’ingénierie sociale avancées",
+      "CYBERCRIMINALITÉ & ENQUÊTES - Surveillance réseau pour enquêtes"
     ]
   },
-  "cat_index": 442,
+  "cat_index": 444,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1744,8 +1750,8 @@
     "CYBERCRIMINALITÉ & ENQUÊTES - Les forums clandestins de hackers": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Analyse des ransomwares modernes": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Identifier les phishing sophistiqués": 1,
-    "CYBERCRIMINALITÉ & ENQUÊTES - Techniques d’ingénierie sociale avancées": 0,
-    "CYBERCRIMINALITÉ & ENQUÊTES - Surveillance réseau pour enquêtes": 0,
+    "CYBERCRIMINALITÉ & ENQUÊTES - Techniques d’ingénierie sociale avancées": 1,
+    "CYBERCRIMINALITÉ & ENQUÊTES - Surveillance réseau pour enquêtes": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Forensic sur systèmes compromis": 0,
     "CYBERCRIMINALITÉ & ENQUÊTES - Détecter intrusion par honeypot": 0,
     "CYBERCRIMINALITÉ & ENQUÊTES - Analyse d’attaques DDOS": 0,
@@ -3357,8 +3363,12 @@
     "CYBERCRIMINALITÉ & ENQUÊTES - Identifier les phishing sophistiqués": [
       "🚨 Phishing 2025 : Piégé ? Voici comment déjouer les arnaques !"
     ],
-    "CYBERCRIMINALITÉ & ENQUÊTES - Techniques d’ingénierie sociale avancées": [],
-    "CYBERCRIMINALITÉ & ENQUÊTES - Surveillance réseau pour enquêtes": [],
+    "CYBERCRIMINALITÉ & ENQUÊTES - Techniques d’ingénierie sociale avancées": [
+      "🚨 Ils manipulent votre esprit : les pires pièges de 2025"
+    ],
+    "CYBERCRIMINALITÉ & ENQUÊTES - Surveillance réseau pour enquêtes": [
+      "🚨 Cybercriminalité : Le secret ultime pour espionner un réseau"
+    ],
     "CYBERCRIMINALITÉ & ENQUÊTES - Forensic sur systèmes compromis": [],
     "CYBERCRIMINALITÉ & ENQUÊTES - Détecter intrusion par honeypot": [],
     "CYBERCRIMINALITÉ & ENQUÊTES - Analyse d’attaques DDOS": [],
