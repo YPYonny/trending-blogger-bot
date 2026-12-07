@@ -445,7 +445,9 @@
     "d6271588701ffca4bf38ae0d1487a4f7dbeac1b5",
     "83365b4b75e799a11af8322ca8b9d9c0df15c6d7",
     "369ed51546ea969f1ebdc69b3b161337a19ec523",
-    "827f796ad2462f4d8bf58c23784dff5660afb07e"
+    "827f796ad2462f4d8bf58c23784dff5660afb07e",
+    "c6fab9bd53b33cd8197ce9855a102ea8222698c2",
+    "3398041dcd1aee9a83bfc78760e3fdb93fc285df"
   ],
   "days": {
     "2026-04-05": [
@@ -1311,9 +1313,13 @@
     "2026-12-06": [
       "CYBERCRIMINALITÉ & ENQUÊTES - Forensic sur systèmes compromis",
       "CYBERCRIMINALITÉ & ENQUÊTES - Détecter intrusion par honeypot"
+    ],
+    "2026-12-07": [
+      "CYBERCRIMINALITÉ & ENQUÊTES - Analyse d’attaques DDOS",
+      "CYBERCRIMINALITÉ & ENQUÊTES - Rechercher les vulnérabilités web"
     ]
   },
-  "cat_index": 446,
+  "cat_index": 448,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1760,8 +1766,8 @@
     "CYBERCRIMINALITÉ & ENQUÊTES - Surveillance réseau pour enquêtes": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Forensic sur systèmes compromis": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Détecter intrusion par honeypot": 1,
-    "CYBERCRIMINALITÉ & ENQUÊTES - Analyse d’attaques DDOS": 0,
-    "CYBERCRIMINALITÉ & ENQUÊTES - Rechercher les vulnérabilités web": 0,
+    "CYBERCRIMINALITÉ & ENQUÊTES - Analyse d’attaques DDOS": 1,
+    "CYBERCRIMINALITÉ & ENQUÊTES - Rechercher les vulnérabilités web": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Étudier les logiciels espions": 0,
     "CYBERCRIMINALITÉ & ENQUÊTES - Identifier campagnes de spam avancées": 0,
     "IOT ET OBJETS CONNECTÉS - Sécuriser une caméra connectée": 0,
@@ -3381,8 +3387,12 @@
     "CYBERCRIMINALITÉ & ENQUÊTES - Détecter intrusion par honeypot": [
       "🚨 Ils s'immiscent chez vous : le piège ultime pour les démasquer"
     ],
-    "CYBERCRIMINALITÉ & ENQUÊTES - Analyse d’attaques DDOS": [],
-    "CYBERCRIMINALITÉ & ENQUÊTES - Rechercher les vulnérabilités web": [],
+    "CYBERCRIMINALITÉ & ENQUÊTES - Analyse d’attaques DDOS": [
+      "🚨 DDoS : L'attaque fatale qu'ils veulent vous cacher !"
+    ],
+    "CYBERCRIMINALITÉ & ENQUÊTES - Rechercher les vulnérabilités web": [
+      "🚨 Hackers éthiques : le guide ultime pour trouver les failles web"
+    ],
     "CYBERCRIMINALITÉ & ENQUÊTES - Étudier les logiciels espions": [],
     "CYBERCRIMINALITÉ & ENQUÊTES - Identifier campagnes de spam avancées": [],
     "IOT ET OBJETS CONNECTÉS - Sécuriser une caméra connectée": [],
