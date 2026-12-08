@@ -447,7 +447,9 @@
     "369ed51546ea969f1ebdc69b3b161337a19ec523",
     "827f796ad2462f4d8bf58c23784dff5660afb07e",
     "c6fab9bd53b33cd8197ce9855a102ea8222698c2",
-    "3398041dcd1aee9a83bfc78760e3fdb93fc285df"
+    "3398041dcd1aee9a83bfc78760e3fdb93fc285df",
+    "80e13be833859c9b4330bb266a4996fb1a674714",
+    "ce7fb481d8190a8552173b3d9cd4cead618c6404"
   ],
   "days": {
     "2026-04-05": [
@@ -1317,9 +1319,13 @@
     "2026-12-07": [
       "CYBERCRIMINALITÉ & ENQUÊTES - Analyse d’attaques DDOS",
       "CYBERCRIMINALITÉ & ENQUÊTES - Rechercher les vulnérabilités web"
+    ],
+    "2026-12-08": [
+      "CYBERCRIMINALITÉ & ENQUÊTES - Étudier les logiciels espions",
+      "CYBERCRIMINALITÉ & ENQUÊTES - Identifier campagnes de spam avancées"
     ]
   },
-  "cat_index": 448,
+  "cat_index": 450,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1768,8 +1774,8 @@
     "CYBERCRIMINALITÉ & ENQUÊTES - Détecter intrusion par honeypot": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Analyse d’attaques DDOS": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Rechercher les vulnérabilités web": 1,
-    "CYBERCRIMINALITÉ & ENQUÊTES - Étudier les logiciels espions": 0,
-    "CYBERCRIMINALITÉ & ENQUÊTES - Identifier campagnes de spam avancées": 0,
+    "CYBERCRIMINALITÉ & ENQUÊTES - Étudier les logiciels espions": 1,
+    "CYBERCRIMINALITÉ & ENQUÊTES - Identifier campagnes de spam avancées": 1,
     "IOT ET OBJETS CONNECTÉS - Sécuriser une caméra connectée": 0,
     "IOT ET OBJETS CONNECTÉS - Installer un objet connecté en toute sécurité": 0,
     "IOT ET OBJETS CONNECTÉS - Comprendre les risques des objets connectés": 0,
@@ -3393,8 +3399,12 @@
     "CYBERCRIMINALITÉ & ENQUÊTES - Rechercher les vulnérabilités web": [
       "🚨 Hackers éthiques : le guide ultime pour trouver les failles web"
     ],
-    "CYBERCRIMINALITÉ & ENQUÊTES - Étudier les logiciels espions": [],
-    "CYBERCRIMINALITÉ & ENQUÊTES - Identifier campagnes de spam avancées": [],
+    "CYBERCRIMINALITÉ & ENQUÊTES - Étudier les logiciels espions": [
+      "🚨 Logiciels espions : enquête exclusive sur les dangers cachés"
+    ],
+    "CYBERCRIMINALITÉ & ENQUÊTES - Identifier campagnes de spam avancées": [
+      "🚨 Spam 2.0 : Comment traquer ces campagnes redoutables"
+    ],
     "IOT ET OBJETS CONNECTÉS - Sécuriser une caméra connectée": [],
     "IOT ET OBJETS CONNECTÉS - Installer un objet connecté en toute sécurité": [],
     "IOT ET OBJETS CONNECTÉS - Comprendre les risques des objets connectés": [],
