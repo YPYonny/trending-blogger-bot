@@ -449,7 +449,9 @@
     "c6fab9bd53b33cd8197ce9855a102ea8222698c2",
     "3398041dcd1aee9a83bfc78760e3fdb93fc285df",
     "80e13be833859c9b4330bb266a4996fb1a674714",
-    "ce7fb481d8190a8552173b3d9cd4cead618c6404"
+    "ce7fb481d8190a8552173b3d9cd4cead618c6404",
+    "5a62f2929d09b4682ebe5811f932f05283c3d7e0",
+    "99486bf12981363ef398a41a770f06d15b6a2dcb"
   ],
   "days": {
     "2026-04-05": [
@@ -1323,9 +1325,13 @@
     "2026-12-08": [
       "CYBERCRIMINALITÉ & ENQUÊTES - Étudier les logiciels espions",
       "CYBERCRIMINALITÉ & ENQUÊTES - Identifier campagnes de spam avancées"
+    ],
+    "2026-12-09": [
+      "IOT ET OBJETS CONNECTÉS - Sécuriser une caméra connectée",
+      "IOT ET OBJETS CONNECTÉS - Installer un objet connecté en toute sécurité"
     ]
   },
-  "cat_index": 450,
+  "cat_index": 452,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1776,8 +1782,8 @@
     "CYBERCRIMINALITÉ & ENQUÊTES - Rechercher les vulnérabilités web": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Étudier les logiciels espions": 1,
     "CYBERCRIMINALITÉ & ENQUÊTES - Identifier campagnes de spam avancées": 1,
-    "IOT ET OBJETS CONNECTÉS - Sécuriser une caméra connectée": 0,
-    "IOT ET OBJETS CONNECTÉS - Installer un objet connecté en toute sécurité": 0,
+    "IOT ET OBJETS CONNECTÉS - Sécuriser une caméra connectée": 1,
+    "IOT ET OBJETS CONNECTÉS - Installer un objet connecté en toute sécurité": 1,
     "IOT ET OBJETS CONNECTÉS - Comprendre les risques des objets connectés": 0,
     "IOT ET OBJETS CONNECTÉS - Piratage de voiture connectée (explication théorique)": 0,
     "IOT ET OBJETS CONNECTÉS - Configurer une montre connectée": 0,
@@ -3405,8 +3411,12 @@
     "CYBERCRIMINALITÉ & ENQUÊTES - Identifier campagnes de spam avancées": [
       "🚨 Spam 2.0 : Comment traquer ces campagnes redoutables"
     ],
-    "IOT ET OBJETS CONNECTÉS - Sécuriser une caméra connectée": [],
-    "IOT ET OBJETS CONNECTÉS - Installer un objet connecté en toute sécurité": [],
+    "IOT ET OBJETS CONNECTÉS - Sécuriser une caméra connectée": [
+      "🚨 Sécuriser sa caméra connectée : Le guide ultime 2025"
+    ],
+    "IOT ET OBJETS CONNECTÉS - Installer un objet connecté en toute sécurité": [
+      "🚨 Objets connectés : Le guide ultime pour les installer sans risque"
+    ],
     "IOT ET OBJETS CONNECTÉS - Comprendre les risques des objets connectés": [],
     "IOT ET OBJETS CONNECTÉS - Piratage de voiture connectée (explication théorique)": [],
     "IOT ET OBJETS CONNECTÉS - Configurer une montre connectée": [],
