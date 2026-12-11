@@ -453,7 +453,9 @@
     "5a62f2929d09b4682ebe5811f932f05283c3d7e0",
     "99486bf12981363ef398a41a770f06d15b6a2dcb",
     "9017b7d3b91bcfd777986401dc7c8c707cd77902",
-    "9d8d11def3b3439e7a36ac5c0939c4305fb5cb76"
+    "9d8d11def3b3439e7a36ac5c0939c4305fb5cb76",
+    "0263c16d2599cf14f8fe5be2fe00b2b46f4bbc75",
+    "32a06f1b94b6e7731d437343411f76817b616e5b"
   ],
   "days": {
     "2026-04-05": [
@@ -1335,9 +1337,13 @@
     "2026-12-10": [
       "IOT ET OBJETS CONNECTÉS - Comprendre les risques des objets connectés",
       "IOT ET OBJETS CONNECTÉS - Piratage de voiture connectée (explication théorique)"
+    ],
+    "2026-12-11": [
+      "IOT ET OBJETS CONNECTÉS - Configurer une montre connectée",
+      "IOT ET OBJETS CONNECTÉS - Protéger un thermostat intelligent"
     ]
   },
-  "cat_index": 454,
+  "cat_index": 456,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1792,8 +1798,8 @@
     "IOT ET OBJETS CONNECTÉS - Installer un objet connecté en toute sécurité": 1,
     "IOT ET OBJETS CONNECTÉS - Comprendre les risques des objets connectés": 1,
     "IOT ET OBJETS CONNECTÉS - Piratage de voiture connectée (explication théorique)": 1,
-    "IOT ET OBJETS CONNECTÉS - Configurer une montre connectée": 0,
-    "IOT ET OBJETS CONNECTÉS - Protéger un thermostat intelligent": 0,
+    "IOT ET OBJETS CONNECTÉS - Configurer une montre connectée": 1,
+    "IOT ET OBJETS CONNECTÉS - Protéger un thermostat intelligent": 1,
     "IOT ET OBJETS CONNECTÉS - Suivi de santé et données privées": 0,
     "IOT ET OBJETS CONNECTÉS - Détecter une intrusion via objets connectés": 0,
     "IOT ET OBJETS CONNECTÉS - Sécuriser une maison intelligente": 0,
@@ -3429,8 +3435,12 @@
     "IOT ET OBJETS CONNECTÉS - Piratage de voiture connectée (explication théorique)": [
       "🚨 Voitures connectées : le piratage théorique enfin dévoilé"
     ],
-    "IOT ET OBJETS CONNECTÉS - Configurer une montre connectée": [],
-    "IOT ET OBJETS CONNECTÉS - Protéger un thermostat intelligent": [],
+    "IOT ET OBJETS CONNECTÉS - Configurer une montre connectée": [
+      "⌚ Configurer sa montre connectée : le guide ultime 2025"
+    ],
+    "IOT ET OBJETS CONNECTÉS - Protéger un thermostat intelligent": [
+      "🔒 Sécurisez votre thermostat connecté contre le piratage !"
+    ],
     "IOT ET OBJETS CONNECTÉS - Suivi de santé et données privées": [],
     "IOT ET OBJETS CONNECTÉS - Détecter une intrusion via objets connectés": [],
     "IOT ET OBJETS CONNECTÉS - Sécuriser une maison intelligente": [],
