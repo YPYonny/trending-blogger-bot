@@ -457,7 +457,9 @@
     "0263c16d2599cf14f8fe5be2fe00b2b46f4bbc75",
     "32a06f1b94b6e7731d437343411f76817b616e5b",
     "44f04995c2d79fa56aae672a01b816f12cd7c017",
-    "27cd04c2013e5a66670c5f735781c7a959f5e0d1"
+    "27cd04c2013e5a66670c5f735781c7a959f5e0d1",
+    "0fdbae11d101741a937ceeb2c20071d88b9f9253",
+    "3060fdd42b579e8d999981b48cdf98b1b0041ef5"
   ],
   "days": {
     "2026-04-05": [
@@ -1347,9 +1349,13 @@
     "2026-12-12": [
       "IOT ET OBJETS CONNECTÉS - Suivi de santé et données privées",
       "IOT ET OBJETS CONNECTÉS - Détecter une intrusion via objets connectés"
+    ],
+    "2026-12-13": [
+      "IOT ET OBJETS CONNECTÉS - Sécuriser une maison intelligente",
+      "IOT ET OBJETS CONNECTÉS - Limiter les données collectées par les objets"
     ]
   },
-  "cat_index": 458,
+  "cat_index": 460,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1808,8 +1814,8 @@
     "IOT ET OBJETS CONNECTÉS - Protéger un thermostat intelligent": 1,
     "IOT ET OBJETS CONNECTÉS - Suivi de santé et données privées": 1,
     "IOT ET OBJETS CONNECTÉS - Détecter une intrusion via objets connectés": 1,
-    "IOT ET OBJETS CONNECTÉS - Sécuriser une maison intelligente": 0,
-    "IOT ET OBJETS CONNECTÉS - Limiter les données collectées par les objets": 0,
+    "IOT ET OBJETS CONNECTÉS - Sécuriser une maison intelligente": 1,
+    "IOT ET OBJETS CONNECTÉS - Limiter les données collectées par les objets": 1,
     "IOT ET OBJETS CONNECTÉS - Sécuriser un réseau Wi-Fi IoT": 0,
     "IOT ET OBJETS CONNECTÉS - Chiffrer les données des capteurs": 0,
     "IOT ET OBJETS CONNECTÉS - Mettre à jour firmware automatiquement": 0,
@@ -3453,8 +3459,12 @@
     "IOT ET OBJETS CONNECTÉS - Détecter une intrusion via objets connectés": [
       "🚨 Objets connectés : le piège ultime pour stopper les cambrioleurs"
     ],
-    "IOT ET OBJETS CONNECTÉS - Sécuriser une maison intelligente": [],
-    "IOT ET OBJETS CONNECTÉS - Limiter les données collectées par les objets": [],
+    "IOT ET OBJETS CONNECTÉS - Sécuriser une maison intelligente": [
+      "🚨 Maison connectée : vos objets espionnent-ils votre vie privée ?"
+    ],
+    "IOT ET OBJETS CONNECTÉS - Limiter les données collectées par les objets": [
+      "🔒 Objets connectés : espions malgré eux ?"
+    ],
     "IOT ET OBJETS CONNECTÉS - Sécuriser un réseau Wi-Fi IoT": [],
     "IOT ET OBJETS CONNECTÉS - Chiffrer les données des capteurs": [],
     "IOT ET OBJETS CONNECTÉS - Mettre à jour firmware automatiquement": [],
