@@ -461,7 +461,9 @@
     "0fdbae11d101741a937ceeb2c20071d88b9f9253",
     "3060fdd42b579e8d999981b48cdf98b1b0041ef5",
     "ecff00a8c17fb9e068452e6d35ba5c04885901b1",
-    "fc496a3ca950d68a92615bb6c0b7098c67480bcf"
+    "fc496a3ca950d68a92615bb6c0b7098c67480bcf",
+    "c608e72bd6e7d655d92ad4d2bc5431bb626982a0",
+    "b674abb07424cf7d34ae8b342928839191c57f59"
   ],
   "days": {
     "2026-04-05": [
@@ -1359,9 +1361,13 @@
     "2026-12-15": [
       "IOT ET OBJETS CONNECTÉS - Sécuriser un réseau Wi-Fi IoT",
       "IOT ET OBJETS CONNECTÉS - Chiffrer les données des capteurs"
+    ],
+    "2026-12-16": [
+      "IOT ET OBJETS CONNECTÉS - Mettre à jour firmware automatiquement",
+      "IOT ET OBJETS CONNECTÉS - Surveillance des logs IoT"
     ]
   },
-  "cat_index": 462,
+  "cat_index": 464,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1824,8 +1830,8 @@
     "IOT ET OBJETS CONNECTÉS - Limiter les données collectées par les objets": 1,
     "IOT ET OBJETS CONNECTÉS - Sécuriser un réseau Wi-Fi IoT": 1,
     "IOT ET OBJETS CONNECTÉS - Chiffrer les données des capteurs": 1,
-    "IOT ET OBJETS CONNECTÉS - Mettre à jour firmware automatiquement": 0,
-    "IOT ET OBJETS CONNECTÉS - Surveillance des logs IoT": 0,
+    "IOT ET OBJETS CONNECTÉS - Mettre à jour firmware automatiquement": 1,
+    "IOT ET OBJETS CONNECTÉS - Surveillance des logs IoT": 1,
     "IOT ET OBJETS CONNECTÉS - Éviter la collecte excessive de données": 0,
     "IOT ET OBJETS CONNECTÉS - Sécuriser un détecteur de fumée connecté": 0,
     "IOT ET OBJETS CONNECTÉS - Configurer alertes intrusion": 0,
@@ -3477,8 +3483,12 @@
     "IOT ET OBJETS CONNECTÉS - Chiffrer les données des capteurs": [
       "🔒 Chiffrement IoT : Le guide ultime pour sécuriser vos capteurs !"
     ],
-    "IOT ET OBJETS CONNECTÉS - Mettre à jour firmware automatiquement": [],
-    "IOT ET OBJETS CONNECTÉS - Surveillance des logs IoT": [],
+    "IOT ET OBJETS CONNECTÉS - Mettre à jour firmware automatiquement": [
+      "🚨 Fini les bugs : automatisez les mises à jour de vos objets connectés"
+    ],
+    "IOT ET OBJETS CONNECTÉS - Surveillance des logs IoT": [
+      "🚨 Risques IoT : Pourquoi surveiller vos logs va tout changer !"
+    ],
     "IOT ET OBJETS CONNECTÉS - Éviter la collecte excessive de données": [],
     "IOT ET OBJETS CONNECTÉS - Sécuriser un détecteur de fumée connecté": [],
     "IOT ET OBJETS CONNECTÉS - Configurer alertes intrusion": [],
