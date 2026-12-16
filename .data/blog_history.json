@@ -463,7 +463,9 @@
     "ecff00a8c17fb9e068452e6d35ba5c04885901b1",
     "fc496a3ca950d68a92615bb6c0b7098c67480bcf",
     "c608e72bd6e7d655d92ad4d2bc5431bb626982a0",
-    "b674abb07424cf7d34ae8b342928839191c57f59"
+    "b674abb07424cf7d34ae8b342928839191c57f59",
+    "525212afaefcd0eed0983ca3bdcb2989a1794cbc",
+    "ec13f758f400305d851eddaa5a31360042d77f22"
   ],
   "days": {
     "2026-04-05": [
@@ -1363,11 +1365,11 @@
       "IOT ET OBJETS CONNECTÉS - Chiffrer les données des capteurs"
     ],
     "2026-12-16": [
-      "IOT ET OBJETS CONNECTÉS - Mettre à jour firmware automatiquement",
-      "IOT ET OBJETS CONNECTÉS - Surveillance des logs IoT"
+      "IOT ET OBJETS CONNECTÉS - Éviter la collecte excessive de données",
+      "IOT ET OBJETS CONNECTÉS - Sécuriser un détecteur de fumée connecté"
     ]
   },
-  "cat_index": 464,
+  "cat_index": 466,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1832,8 +1834,8 @@
     "IOT ET OBJETS CONNECTÉS - Chiffrer les données des capteurs": 1,
     "IOT ET OBJETS CONNECTÉS - Mettre à jour firmware automatiquement": 1,
     "IOT ET OBJETS CONNECTÉS - Surveillance des logs IoT": 1,
-    "IOT ET OBJETS CONNECTÉS - Éviter la collecte excessive de données": 0,
-    "IOT ET OBJETS CONNECTÉS - Sécuriser un détecteur de fumée connecté": 0,
+    "IOT ET OBJETS CONNECTÉS - Éviter la collecte excessive de données": 1,
+    "IOT ET OBJETS CONNECTÉS - Sécuriser un détecteur de fumée connecté": 1,
     "IOT ET OBJETS CONNECTÉS - Configurer alertes intrusion": 0,
     "IOT ET OBJETS CONNECTÉS - Détection d’anomalies IoT": 0,
     "IOT ET OBJETS CONNECTÉS - Protection de la domotique": 0,
@@ -3489,8 +3491,12 @@
     "IOT ET OBJETS CONNECTÉS - Surveillance des logs IoT": [
       "🚨 Risques IoT : Pourquoi surveiller vos logs va tout changer !"
     ],
-    "IOT ET OBJETS CONNECTÉS - Éviter la collecte excessive de données": [],
-    "IOT ET OBJETS CONNECTÉS - Sécuriser un détecteur de fumée connecté": [],
+    "IOT ET OBJETS CONNECTÉS - Éviter la collecte excessive de données": [
+      "🔒 Objets connectés : espions malgré vous ? Stop aux données volées"
+    ],
+    "IOT ET OBJETS CONNECTÉS - Sécuriser un détecteur de fumée connecté": [
+      "🚨 Alerte : Votre détecteur de fumée connecté est-il vraiment sûr ?"
+    ],
     "IOT ET OBJETS CONNECTÉS - Configurer alertes intrusion": [],
     "IOT ET OBJETS CONNECTÉS - Détection d’anomalies IoT": [],
     "IOT ET OBJETS CONNECTÉS - Protection de la domotique": [],
