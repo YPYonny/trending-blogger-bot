@@ -465,7 +465,9 @@
     "c608e72bd6e7d655d92ad4d2bc5431bb626982a0",
     "b674abb07424cf7d34ae8b342928839191c57f59",
     "525212afaefcd0eed0983ca3bdcb2989a1794cbc",
-    "ec13f758f400305d851eddaa5a31360042d77f22"
+    "ec13f758f400305d851eddaa5a31360042d77f22",
+    "462e0eb8db094329d278e27e9a76cd6833350bd7",
+    "c9357f32460a473d1603d5432cc64ca7da38fb24"
   ],
   "days": {
     "2026-04-05": [
@@ -1367,9 +1369,13 @@
     "2026-12-16": [
       "IOT ET OBJETS CONNECTÉS - Éviter la collecte excessive de données",
       "IOT ET OBJETS CONNECTÉS - Sécuriser un détecteur de fumée connecté"
+    ],
+    "2026-12-17": [
+      "IOT ET OBJETS CONNECTÉS - Configurer alertes intrusion",
+      "IOT ET OBJETS CONNECTÉS - Détection d’anomalies IoT"
     ]
   },
-  "cat_index": 466,
+  "cat_index": 468,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1836,8 +1842,8 @@
     "IOT ET OBJETS CONNECTÉS - Surveillance des logs IoT": 1,
     "IOT ET OBJETS CONNECTÉS - Éviter la collecte excessive de données": 1,
     "IOT ET OBJETS CONNECTÉS - Sécuriser un détecteur de fumée connecté": 1,
-    "IOT ET OBJETS CONNECTÉS - Configurer alertes intrusion": 0,
-    "IOT ET OBJETS CONNECTÉS - Détection d’anomalies IoT": 0,
+    "IOT ET OBJETS CONNECTÉS - Configurer alertes intrusion": 1,
+    "IOT ET OBJETS CONNECTÉS - Détection d’anomalies IoT": 1,
     "IOT ET OBJETS CONNECTÉS - Protection de la domotique": 0,
     "IOT ET OBJETS CONNECTÉS - Gestion des permissions IoT": 0,
     "5G ET RÉSEAUX - Comprendre le fonctionnement de la 5G": 0,
@@ -3497,8 +3503,12 @@
     "IOT ET OBJETS CONNECTÉS - Sécuriser un détecteur de fumée connecté": [
       "🚨 Alerte : Votre détecteur de fumée connecté est-il vraiment sûr ?"
     ],
-    "IOT ET OBJETS CONNECTÉS - Configurer alertes intrusion": [],
-    "IOT ET OBJETS CONNECTÉS - Détection d’anomalies IoT": [],
+    "IOT ET OBJETS CONNECTÉS - Configurer alertes intrusion": [
+      "🚨 Sécurisez votre maison : le guide ultime anti-intrusion !"
+    ],
+    "IOT ET OBJETS CONNECTÉS - Détection d’anomalies IoT": [
+      "🚨 Objets connectés : comment stopper les pannes IoT avant le crash"
+    ],
     "IOT ET OBJETS CONNECTÉS - Protection de la domotique": [],
     "IOT ET OBJETS CONNECTÉS - Gestion des permissions IoT": [],
     "5G ET RÉSEAUX - Comprendre le fonctionnement de la 5G": [],
