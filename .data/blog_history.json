@@ -467,7 +467,9 @@
     "525212afaefcd0eed0983ca3bdcb2989a1794cbc",
     "ec13f758f400305d851eddaa5a31360042d77f22",
     "462e0eb8db094329d278e27e9a76cd6833350bd7",
-    "c9357f32460a473d1603d5432cc64ca7da38fb24"
+    "c9357f32460a473d1603d5432cc64ca7da38fb24",
+    "da41ca684d67bf5be56022606321ccff197e15f3",
+    "f055c8f371a9432cd66f68409f31b7cc2c87a19d"
   ],
   "days": {
     "2026-04-05": [
@@ -1373,9 +1375,13 @@
     "2026-12-17": [
       "IOT ET OBJETS CONNECTÉS - Configurer alertes intrusion",
       "IOT ET OBJETS CONNECTÉS - Détection d’anomalies IoT"
+    ],
+    "2026-12-18": [
+      "IOT ET OBJETS CONNECTÉS - Protection de la domotique",
+      "IOT ET OBJETS CONNECTÉS - Gestion des permissions IoT"
     ]
   },
-  "cat_index": 468,
+  "cat_index": 470,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1844,8 +1850,8 @@
     "IOT ET OBJETS CONNECTÉS - Sécuriser un détecteur de fumée connecté": 1,
     "IOT ET OBJETS CONNECTÉS - Configurer alertes intrusion": 1,
     "IOT ET OBJETS CONNECTÉS - Détection d’anomalies IoT": 1,
-    "IOT ET OBJETS CONNECTÉS - Protection de la domotique": 0,
-    "IOT ET OBJETS CONNECTÉS - Gestion des permissions IoT": 0,
+    "IOT ET OBJETS CONNECTÉS - Protection de la domotique": 1,
+    "IOT ET OBJETS CONNECTÉS - Gestion des permissions IoT": 1,
     "5G ET RÉSEAUX - Comprendre le fonctionnement de la 5G": 0,
     "5G ET RÉSEAUX - Les avantages et risques de la 5G": 0,
     "5G ET RÉSEAUX - Configurer un routeur 5G": 0,
@@ -3509,8 +3515,12 @@
     "IOT ET OBJETS CONNECTÉS - Détection d’anomalies IoT": [
       "🚨 Objets connectés : comment stopper les pannes IoT avant le crash"
     ],
-    "IOT ET OBJETS CONNECTÉS - Protection de la domotique": [],
-    "IOT ET OBJETS CONNECTÉS - Gestion des permissions IoT": [],
+    "IOT ET OBJETS CONNECTÉS - Protection de la domotique": [
+      "🚨 Domotique piratée : 5 réflexes pour sécuriser votre maison connectée"
+    ],
+    "IOT ET OBJETS CONNECTÉS - Gestion des permissions IoT": [
+      "🔒 IoT : Le piège des permissions que tout le monde ignore !"
+    ],
     "5G ET RÉSEAUX - Comprendre le fonctionnement de la 5G": [],
     "5G ET RÉSEAUX - Les avantages et risques de la 5G": [],
     "5G ET RÉSEAUX - Configurer un routeur 5G": [],
