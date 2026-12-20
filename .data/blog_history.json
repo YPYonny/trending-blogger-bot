@@ -471,7 +471,9 @@
     "da41ca684d67bf5be56022606321ccff197e15f3",
     "f055c8f371a9432cd66f68409f31b7cc2c87a19d",
     "553e533d0c1b083410dbfeb2c5e94b7109b36c4d",
-    "61479469fe1602c27fd540a936d31733a8627d9c"
+    "61479469fe1602c27fd540a936d31733a8627d9c",
+    "0941c42f70353cae222a4cb8b53663e75c4fe19a",
+    "fe375b72acef1bbcff69675551dbf568cc59cf56"
   ],
   "days": {
     "2026-04-05": [
@@ -1385,9 +1387,13 @@
     "2026-12-19": [
       "5G ET RÉSEAUX - Comprendre le fonctionnement de la 5G",
       "5G ET RÉSEAUX - Les avantages et risques de la 5G"
+    ],
+    "2026-12-20": [
+      "5G ET RÉSEAUX - Configurer un routeur 5G",
+      "5G ET RÉSEAUX - Comparaison entre 4G et 5G"
     ]
   },
-  "cat_index": 472,
+  "cat_index": 474,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1860,8 +1866,8 @@
     "IOT ET OBJETS CONNECTÉS - Gestion des permissions IoT": 1,
     "5G ET RÉSEAUX - Comprendre le fonctionnement de la 5G": 1,
     "5G ET RÉSEAUX - Les avantages et risques de la 5G": 1,
-    "5G ET RÉSEAUX - Configurer un routeur 5G": 0,
-    "5G ET RÉSEAUX - Comparaison entre 4G et 5G": 0,
+    "5G ET RÉSEAUX - Configurer un routeur 5G": 1,
+    "5G ET RÉSEAUX - Comparaison entre 4G et 5G": 1,
     "5G ET RÉSEAUX - Sécurité des réseaux mobiles": 0,
     "5G ET RÉSEAUX - L’impact de la 5G sur les objets connectés": 0,
     "5G ET RÉSEAUX - Optimiser son réseau domestique": 0,
@@ -3533,8 +3539,12 @@
     "5G ET RÉSEAUX - Les avantages et risques de la 5G": [
       "⚡ Tout savoir sur la 5G : les secrets enfin révélés !"
     ],
-    "5G ET RÉSEAUX - Configurer un routeur 5G": [],
-    "5G ET RÉSEAUX - Comparaison entre 4G et 5G": [],
+    "5G ET RÉSEAUX - Configurer un routeur 5G": [
+      "🚀 Routeur 5G : Le guide ultime pour enfin booster votre connexion !"
+    ],
+    "5G ET RÉSEAUX - Comparaison entre 4G et 5G": [
+      "⚡ 4G vs 5G : Laquelle explose vraiment vos débits en 2025 ?"
+    ],
     "5G ET RÉSEAUX - Sécurité des réseaux mobiles": [],
     "5G ET RÉSEAUX - L’impact de la 5G sur les objets connectés": [],
     "5G ET RÉSEAUX - Optimiser son réseau domestique": [],
