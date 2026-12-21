@@ -473,7 +473,9 @@
     "553e533d0c1b083410dbfeb2c5e94b7109b36c4d",
     "61479469fe1602c27fd540a936d31733a8627d9c",
     "0941c42f70353cae222a4cb8b53663e75c4fe19a",
-    "fe375b72acef1bbcff69675551dbf568cc59cf56"
+    "fe375b72acef1bbcff69675551dbf568cc59cf56",
+    "b17bc43407ee70d1fb7c59eed88258418b1a94b0",
+    "b6b35356e94ed9b75a1d429c702908e6002ac5dd"
   ],
   "days": {
     "2026-04-05": [
@@ -1391,9 +1393,13 @@
     "2026-12-20": [
       "5G ET RÉSEAUX - Configurer un routeur 5G",
       "5G ET RÉSEAUX - Comparaison entre 4G et 5G"
+    ],
+    "2026-12-21": [
+      "5G ET RÉSEAUX - Sécurité des réseaux mobiles",
+      "5G ET RÉSEAUX - L’impact de la 5G sur les objets connectés"
     ]
   },
-  "cat_index": 474,
+  "cat_index": 476,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1868,8 +1874,8 @@
     "5G ET RÉSEAUX - Les avantages et risques de la 5G": 1,
     "5G ET RÉSEAUX - Configurer un routeur 5G": 1,
     "5G ET RÉSEAUX - Comparaison entre 4G et 5G": 1,
-    "5G ET RÉSEAUX - Sécurité des réseaux mobiles": 0,
-    "5G ET RÉSEAUX - L’impact de la 5G sur les objets connectés": 0,
+    "5G ET RÉSEAUX - Sécurité des réseaux mobiles": 1,
+    "5G ET RÉSEAUX - L’impact de la 5G sur les objets connectés": 1,
     "5G ET RÉSEAUX - Optimiser son réseau domestique": 0,
     "5G ET RÉSEAUX - Utiliser la 5G pour le gaming": 0,
     "5G ET RÉSEAUX - Tester la vitesse de son réseau": 0,
@@ -3545,8 +3551,12 @@
     "5G ET RÉSEAUX - Comparaison entre 4G et 5G": [
       "⚡ 4G vs 5G : Laquelle explose vraiment vos débits en 2025 ?"
     ],
-    "5G ET RÉSEAUX - Sécurité des réseaux mobiles": [],
-    "5G ET RÉSEAUX - L’impact de la 5G sur les objets connectés": [],
+    "5G ET RÉSEAUX - Sécurité des réseaux mobiles": [
+      "✨ 5G ET RÉSEAUX - Sécurité des réseaux mobiles"
+    ],
+    "5G ET RÉSEAUX - L’impact de la 5G sur les objets connectés": [
+      "⚡ Objets connectés : pourquoi la 5G va tout changer !"
+    ],
     "5G ET RÉSEAUX - Optimiser son réseau domestique": [],
     "5G ET RÉSEAUX - Utiliser la 5G pour le gaming": [],
     "5G ET RÉSEAUX - Tester la vitesse de son réseau": [],
