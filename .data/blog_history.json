@@ -477,7 +477,9 @@
     "b17bc43407ee70d1fb7c59eed88258418b1a94b0",
     "b6b35356e94ed9b75a1d429c702908e6002ac5dd",
     "b15a01554b7c81f1e60c06cf49555dc8037d8843",
-    "6f1f54b16198ae68daa7065c8608a4ef76191315"
+    "6f1f54b16198ae68daa7065c8608a4ef76191315",
+    "0b09a92fa2dae95959cce5cd0f3c3a34a785a551",
+    "19641db86c925fc871b3368542743a60162b4193"
   ],
   "days": {
     "2026-04-05": [
@@ -1403,9 +1405,13 @@
     "2026-12-22": [
       "5G ET RÉSEAUX - Optimiser son réseau domestique",
       "5G ET RÉSEAUX - Utiliser la 5G pour le gaming"
+    ],
+    "2026-12-23": [
+      "5G ET RÉSEAUX - Tester la vitesse de son réseau",
+      "5G ET RÉSEAUX - Déployer un petit réseau 5G privé"
     ]
   },
-  "cat_index": 478,
+  "cat_index": 480,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1884,8 +1890,8 @@
     "5G ET RÉSEAUX - L’impact de la 5G sur les objets connectés": 1,
     "5G ET RÉSEAUX - Optimiser son réseau domestique": 1,
     "5G ET RÉSEAUX - Utiliser la 5G pour le gaming": 1,
-    "5G ET RÉSEAUX - Tester la vitesse de son réseau": 0,
-    "5G ET RÉSEAUX - Déployer un petit réseau 5G privé": 0,
+    "5G ET RÉSEAUX - Tester la vitesse de son réseau": 1,
+    "5G ET RÉSEAUX - Déployer un petit réseau 5G privé": 1,
     "5G ET RÉSEAUX - Sécuriser les communications critiques": 0,
     "5G ET RÉSEAUX - Analyse des paquets réseau": 0,
     "5G ET RÉSEAUX - Déploiement réseau privé pour entreprise": 0,
@@ -3569,8 +3575,12 @@
     "5G ET RÉSEAUX - Utiliser la 5G pour le gaming": [
       "🎮 La 5G va-t-elle tuer la fibre pour le cloud gaming ?"
     ],
-    "5G ET RÉSEAUX - Tester la vitesse de son réseau": [],
-    "5G ET RÉSEAUX - Déployer un petit réseau 5G privé": [],
+    "5G ET RÉSEAUX - Tester la vitesse de son réseau": [
+      "⚡ Testez votre 5G : Votre opérateur vous ment-il vraiment ?"
+    ],
+    "5G ET RÉSEAUX - Déployer un petit réseau 5G privé": [
+      "🚀 5G privée : Comment déployer votre propre réseau ?"
+    ],
     "5G ET RÉSEAUX - Sécuriser les communications critiques": [],
     "5G ET RÉSEAUX - Analyse des paquets réseau": [],
     "5G ET RÉSEAUX - Déploiement réseau privé pour entreprise": [],
