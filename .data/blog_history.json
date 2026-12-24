@@ -479,7 +479,9 @@
     "b15a01554b7c81f1e60c06cf49555dc8037d8843",
     "6f1f54b16198ae68daa7065c8608a4ef76191315",
     "0b09a92fa2dae95959cce5cd0f3c3a34a785a551",
-    "19641db86c925fc871b3368542743a60162b4193"
+    "19641db86c925fc871b3368542743a60162b4193",
+    "002dc589d3bab35227a085f3d04d10a31e8c5eff",
+    "0f20cad2f35eb8e2153d0ef291f6a63eaad10545"
   ],
   "days": {
     "2026-04-05": [
@@ -1409,9 +1411,13 @@
     "2026-12-23": [
       "5G ET RÉSEAUX - Tester la vitesse de son réseau",
       "5G ET RÉSEAUX - Déployer un petit réseau 5G privé"
+    ],
+    "2026-12-24": [
+      "5G ET RÉSEAUX - Sécuriser les communications critiques",
+      "5G ET RÉSEAUX - Analyse des paquets réseau"
     ]
   },
-  "cat_index": 480,
+  "cat_index": 482,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1892,8 +1898,8 @@
     "5G ET RÉSEAUX - Utiliser la 5G pour le gaming": 1,
     "5G ET RÉSEAUX - Tester la vitesse de son réseau": 1,
     "5G ET RÉSEAUX - Déployer un petit réseau 5G privé": 1,
-    "5G ET RÉSEAUX - Sécuriser les communications critiques": 0,
-    "5G ET RÉSEAUX - Analyse des paquets réseau": 0,
+    "5G ET RÉSEAUX - Sécuriser les communications critiques": 1,
+    "5G ET RÉSEAUX - Analyse des paquets réseau": 1,
     "5G ET RÉSEAUX - Déploiement réseau privé pour entreprise": 0,
     "5G ET RÉSEAUX - Mesurer les performances réseau": 0,
     "5G ET RÉSEAUX - Comparer les technologies LTE et 5G": 0,
@@ -3581,8 +3587,12 @@
     "5G ET RÉSEAUX - Déployer un petit réseau 5G privé": [
       "🚀 5G privée : Comment déployer votre propre réseau ?"
     ],
-    "5G ET RÉSEAUX - Sécuriser les communications critiques": [],
-    "5G ET RÉSEAUX - Analyse des paquets réseau": [],
+    "5G ET RÉSEAUX - Sécuriser les communications critiques": [
+      "🚨 5G : Le secret ultime pour blinder vos réseaux critiques !"
+    ],
+    "5G ET RÉSEAUX - Analyse des paquets réseau": [
+      "🚨 Analyse 5G : Le secret des paquets réseau enfin révélé !"
+    ],
     "5G ET RÉSEAUX - Déploiement réseau privé pour entreprise": [],
     "5G ET RÉSEAUX - Mesurer les performances réseau": [],
     "5G ET RÉSEAUX - Comparer les technologies LTE et 5G": [],
