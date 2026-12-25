@@ -481,7 +481,9 @@
     "0b09a92fa2dae95959cce5cd0f3c3a34a785a551",
     "19641db86c925fc871b3368542743a60162b4193",
     "002dc589d3bab35227a085f3d04d10a31e8c5eff",
-    "0f20cad2f35eb8e2153d0ef291f6a63eaad10545"
+    "0f20cad2f35eb8e2153d0ef291f6a63eaad10545",
+    "03503707c974743ccc70872f69f44e122ae8ff23",
+    "aa7ca7031b3cd3c7c962df0c58ffb18bd4f92af0"
   ],
   "days": {
     "2026-04-05": [
@@ -1415,9 +1417,13 @@
     "2026-12-24": [
       "5G ET RÉSEAUX - Sécuriser les communications critiques",
       "5G ET RÉSEAUX - Analyse des paquets réseau"
+    ],
+    "2026-12-25": [
+      "5G ET RÉSEAUX - Déploiement réseau privé pour entreprise",
+      "5G ET RÉSEAUX - Mesurer les performances réseau"
     ]
   },
-  "cat_index": 482,
+  "cat_index": 484,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1900,8 +1906,8 @@
     "5G ET RÉSEAUX - Déployer un petit réseau 5G privé": 1,
     "5G ET RÉSEAUX - Sécuriser les communications critiques": 1,
     "5G ET RÉSEAUX - Analyse des paquets réseau": 1,
-    "5G ET RÉSEAUX - Déploiement réseau privé pour entreprise": 0,
-    "5G ET RÉSEAUX - Mesurer les performances réseau": 0,
+    "5G ET RÉSEAUX - Déploiement réseau privé pour entreprise": 1,
+    "5G ET RÉSEAUX - Mesurer les performances réseau": 1,
     "5G ET RÉSEAUX - Comparer les technologies LTE et 5G": 0,
     "5G ET RÉSEAUX - Étudier les antennes et propagation": 0,
     "5G ET RÉSEAUX - Tester la latence et jitter": 0,
@@ -3593,8 +3599,12 @@
     "5G ET RÉSEAUX - Analyse des paquets réseau": [
       "🚨 Analyse 5G : Le secret des paquets réseau enfin révélé !"
     ],
-    "5G ET RÉSEAUX - Déploiement réseau privé pour entreprise": [],
-    "5G ET RÉSEAUX - Mesurer les performances réseau": [],
+    "5G ET RÉSEAUX - Déploiement réseau privé pour entreprise": [
+      "🚀 5G Privée : La révolution invisible qui transforme votre entreprise"
+    ],
+    "5G ET RÉSEAUX - Mesurer les performances réseau": [
+      "⚡ Testez votre 5G : l'outil ultime pour mesurer le vrai débit"
+    ],
     "5G ET RÉSEAUX - Comparer les technologies LTE et 5G": [],
     "5G ET RÉSEAUX - Étudier les antennes et propagation": [],
     "5G ET RÉSEAUX - Tester la latence et jitter": [],
