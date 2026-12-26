@@ -483,7 +483,9 @@
     "002dc589d3bab35227a085f3d04d10a31e8c5eff",
     "0f20cad2f35eb8e2153d0ef291f6a63eaad10545",
     "03503707c974743ccc70872f69f44e122ae8ff23",
-    "aa7ca7031b3cd3c7c962df0c58ffb18bd4f92af0"
+    "aa7ca7031b3cd3c7c962df0c58ffb18bd4f92af0",
+    "81755e7fe80afe378fc877ce9b26d2d736860c8f",
+    "2feaaf1abbf3ef27cf07c7eb4f980c3438c3b11a"
   ],
   "days": {
     "2026-04-05": [
@@ -1421,9 +1423,13 @@
     "2026-12-25": [
       "5G ET RÉSEAUX - Déploiement réseau privé pour entreprise",
       "5G ET RÉSEAUX - Mesurer les performances réseau"
+    ],
+    "2026-12-26": [
+      "5G ET RÉSEAUX - Comparer les technologies LTE et 5G",
+      "5G ET RÉSEAUX - Étudier les antennes et propagation"
     ]
   },
-  "cat_index": 484,
+  "cat_index": 486,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1908,8 +1914,8 @@
     "5G ET RÉSEAUX - Analyse des paquets réseau": 1,
     "5G ET RÉSEAUX - Déploiement réseau privé pour entreprise": 1,
     "5G ET RÉSEAUX - Mesurer les performances réseau": 1,
-    "5G ET RÉSEAUX - Comparer les technologies LTE et 5G": 0,
-    "5G ET RÉSEAUX - Étudier les antennes et propagation": 0,
+    "5G ET RÉSEAUX - Comparer les technologies LTE et 5G": 1,
+    "5G ET RÉSEAUX - Étudier les antennes et propagation": 1,
     "5G ET RÉSEAUX - Tester la latence et jitter": 0,
     "5G ET RÉSEAUX - Détecter les interférences IoT": 0,
     "5G ET RÉSEAUX - Optimisation QoS pour vidéo et streaming": 0,
@@ -3605,8 +3611,12 @@
     "5G ET RÉSEAUX - Mesurer les performances réseau": [
       "⚡ Testez votre 5G : l'outil ultime pour mesurer le vrai débit"
     ],
-    "5G ET RÉSEAUX - Comparer les technologies LTE et 5G": [],
-    "5G ET RÉSEAUX - Étudier les antennes et propagation": [],
+    "5G ET RÉSEAUX - Comparer les technologies LTE et 5G": [
+      "⚡ LTE vs 5G : La vérité que les opérateurs vous cachent !"
+    ],
+    "5G ET RÉSEAUX - Étudier les antennes et propagation": [
+      "📡 Secrets des antennes 5G : tout comprendre enfin !"
+    ],
     "5G ET RÉSEAUX - Tester la latence et jitter": [],
     "5G ET RÉSEAUX - Détecter les interférences IoT": [],
     "5G ET RÉSEAUX - Optimisation QoS pour vidéo et streaming": [],
