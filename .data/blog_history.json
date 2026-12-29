@@ -489,7 +489,9 @@
     "9e14efa0d610459fdbea98c2eec3a49a5a982125",
     "26b35e3b7635b299dc44ee1e7eee6035b600c2f9",
     "5f607e45c80b3750fa66a35031989fc565567bc9",
-    "ee9a304cca33b7dee02f530aa46115b739e0bd15"
+    "ee9a304cca33b7dee02f530aa46115b739e0bd15",
+    "22dd70184b50125d42da0c876923655977966d7c",
+    "d9c31472cce72535b235a1198f3bac3309d1832b"
   ],
   "days": {
     "2026-04-05": [
@@ -1439,9 +1441,13 @@
     "2026-12-28": [
       "5G ET RÉSEAUX - Optimisation QoS pour vidéo et streaming",
       "5G ET RÉSEAUX - Futur de la 6G et innovationsPENTEST - Introduction au hacking éthique"
+    ],
+    "2026-12-29": [
+      "PENTEST - Scanner un réseau avec Nmap",
+      "PENTEST - Exploiter les vulnérabilités avec Metasploit"
     ]
   },
-  "cat_index": 490,
+  "cat_index": 492,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1932,8 +1938,8 @@
     "5G ET RÉSEAUX - Détecter les interférences IoT": 1,
     "5G ET RÉSEAUX - Optimisation QoS pour vidéo et streaming": 1,
     "5G ET RÉSEAUX - Futur de la 6G et innovationsPENTEST - Introduction au hacking éthique": 1,
-    "PENTEST - Scanner un réseau avec Nmap": 0,
-    "PENTEST - Exploiter les vulnérabilités avec Metasploit": 0,
+    "PENTEST - Scanner un réseau avec Nmap": 1,
+    "PENTEST - Exploiter les vulnérabilités avec Metasploit": 1,
     "PENTEST - Analyse de paquets avec Wireshark": 0,
     "PENTEST - Test d’intrusion sur applications web": 0,
     "PENTEST - Créer un lab de test virtuel": 0,
@@ -3641,8 +3647,12 @@
     "5G ET RÉSEAUX - Futur de la 6G et innovationsPENTEST - Introduction au hacking éthique": [
       "🚀 6G & Hacking Éthique : Le Futur Explosif des Réseaux !"
     ],
-    "PENTEST - Scanner un réseau avec Nmap": [],
-    "PENTEST - Exploiter les vulnérabilités avec Metasploit": [],
+    "PENTEST - Scanner un réseau avec Nmap": [
+      "🔥 Scanner un réseau avec Nmap : Le guide ultime du pentesteur !"
+    ],
+    "PENTEST - Exploiter les vulnérabilités avec Metasploit": [
+      "✨ PENTEST - Exploiter les vulnérabilités avec Metasploit"
+    ],
     "PENTEST - Analyse de paquets avec Wireshark": [],
     "PENTEST - Test d’intrusion sur applications web": [],
     "PENTEST - Créer un lab de test virtuel": [],
