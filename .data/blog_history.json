@@ -491,7 +491,9 @@
     "5f607e45c80b3750fa66a35031989fc565567bc9",
     "ee9a304cca33b7dee02f530aa46115b739e0bd15",
     "22dd70184b50125d42da0c876923655977966d7c",
-    "d9c31472cce72535b235a1198f3bac3309d1832b"
+    "d9c31472cce72535b235a1198f3bac3309d1832b",
+    "a05cdfe04660126c801bb3ea281efda4273bc488",
+    "70ad6d2029997df2cdb6117ab8de22b126a952a8"
   ],
   "days": {
     "2026-04-05": [
@@ -1445,9 +1447,13 @@
     "2026-12-29": [
       "PENTEST - Scanner un réseau avec Nmap",
       "PENTEST - Exploiter les vulnérabilités avec Metasploit"
+    ],
+    "2026-12-30": [
+      "PENTEST - Analyse de paquets avec Wireshark",
+      "PENTEST - Test d’intrusion sur applications web"
     ]
   },
-  "cat_index": 492,
+  "cat_index": 494,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1940,8 +1946,8 @@
     "5G ET RÉSEAUX - Futur de la 6G et innovationsPENTEST - Introduction au hacking éthique": 1,
     "PENTEST - Scanner un réseau avec Nmap": 1,
     "PENTEST - Exploiter les vulnérabilités avec Metasploit": 1,
-    "PENTEST - Analyse de paquets avec Wireshark": 0,
-    "PENTEST - Test d’intrusion sur applications web": 0,
+    "PENTEST - Analyse de paquets avec Wireshark": 1,
+    "PENTEST - Test d’intrusion sur applications web": 1,
     "PENTEST - Créer un lab de test virtuel": 0,
     "PENTEST - Techniques d’escalade de privilèges": 0,
     "PENTEST - Utiliser Burp Suite pour tester la sécurité": 0,
@@ -3653,8 +3659,12 @@
     "PENTEST - Exploiter les vulnérabilités avec Metasploit": [
       "✨ PENTEST - Exploiter les vulnérabilités avec Metasploit"
     ],
-    "PENTEST - Analyse de paquets avec Wireshark": [],
-    "PENTEST - Test d’intrusion sur applications web": [],
+    "PENTEST - Analyse de paquets avec Wireshark": [
+      "🦈 Le guide Ultime Wireshark pour hacker les réseaux !"
+    ],
+    "PENTEST - Test d’intrusion sur applications web": [
+      "🔒 Pentest Web : Le guide ultime pour piéger les hackers !"
+    ],
     "PENTEST - Créer un lab de test virtuel": [],
     "PENTEST - Techniques d’escalade de privilèges": [],
     "PENTEST - Utiliser Burp Suite pour tester la sécurité": [],
