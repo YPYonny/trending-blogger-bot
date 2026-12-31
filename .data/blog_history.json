@@ -493,7 +493,9 @@
     "22dd70184b50125d42da0c876923655977966d7c",
     "d9c31472cce72535b235a1198f3bac3309d1832b",
     "a05cdfe04660126c801bb3ea281efda4273bc488",
-    "70ad6d2029997df2cdb6117ab8de22b126a952a8"
+    "70ad6d2029997df2cdb6117ab8de22b126a952a8",
+    "3b01832dcb40bc4654acf24e430a12abb1dcaf02",
+    "576b3c5fec9b57bf3f0a4dfdbfb2e21f72711fb4"
   ],
   "days": {
     "2026-04-05": [
@@ -1451,9 +1453,13 @@
     "2026-12-30": [
       "PENTEST - Analyse de paquets avec Wireshark",
       "PENTEST - Test d’intrusion sur applications web"
+    ],
+    "2026-12-31": [
+      "PENTEST - Créer un lab de test virtuel",
+      "PENTEST - Techniques d’escalade de privilèges"
     ]
   },
-  "cat_index": 494,
+  "cat_index": 496,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1948,8 +1954,8 @@
     "PENTEST - Exploiter les vulnérabilités avec Metasploit": 1,
     "PENTEST - Analyse de paquets avec Wireshark": 1,
     "PENTEST - Test d’intrusion sur applications web": 1,
-    "PENTEST - Créer un lab de test virtuel": 0,
-    "PENTEST - Techniques d’escalade de privilèges": 0,
+    "PENTEST - Créer un lab de test virtuel": 1,
+    "PENTEST - Techniques d’escalade de privilèges": 1,
     "PENTEST - Utiliser Burp Suite pour tester la sécurité": 0,
     "PENTEST - Détection et contournement de firewall": 0,
     "PENTEST - Social engineering et sécurité humaine": 0,
@@ -3665,8 +3671,12 @@
     "PENTEST - Test d’intrusion sur applications web": [
       "🔒 Pentest Web : Le guide ultime pour piéger les hackers !"
     ],
-    "PENTEST - Créer un lab de test virtuel": [],
-    "PENTEST - Techniques d’escalade de privilèges": [],
+    "PENTEST - Créer un lab de test virtuel": [
+      "🔥 Construisez Votre Premier Lab Pentest Virtuel en 5 Minutes !"
+    ],
+    "PENTEST - Techniques d’escalade de privilèges": [
+      "🚨 Escalade de privilèges : La technique ultime en pentest !"
+    ],
     "PENTEST - Utiliser Burp Suite pour tester la sécurité": [],
     "PENTEST - Détection et contournement de firewall": [],
     "PENTEST - Social engineering et sécurité humaine": [],
