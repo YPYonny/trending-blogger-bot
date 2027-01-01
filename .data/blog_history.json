@@ -495,7 +495,9 @@
     "a05cdfe04660126c801bb3ea281efda4273bc488",
     "70ad6d2029997df2cdb6117ab8de22b126a952a8",
     "3b01832dcb40bc4654acf24e430a12abb1dcaf02",
-    "576b3c5fec9b57bf3f0a4dfdbfb2e21f72711fb4"
+    "576b3c5fec9b57bf3f0a4dfdbfb2e21f72711fb4",
+    "7f2314556ebec67d5ab12c9b32026d6c385acdb9",
+    "9eb80e98698e9ed60136f8346278472a2ce9bf07"
   ],
   "days": {
     "2026-04-05": [
@@ -1457,9 +1459,13 @@
     "2026-12-31": [
       "PENTEST - Créer un lab de test virtuel",
       "PENTEST - Techniques d’escalade de privilèges"
+    ],
+    "2027-01-01": [
+      "PENTEST - Utiliser Burp Suite pour tester la sécurité",
+      "PENTEST - Détection et contournement de firewall"
     ]
   },
-  "cat_index": 496,
+  "cat_index": 498,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1956,8 +1962,8 @@
     "PENTEST - Test d’intrusion sur applications web": 1,
     "PENTEST - Créer un lab de test virtuel": 1,
     "PENTEST - Techniques d’escalade de privilèges": 1,
-    "PENTEST - Utiliser Burp Suite pour tester la sécurité": 0,
-    "PENTEST - Détection et contournement de firewall": 0,
+    "PENTEST - Utiliser Burp Suite pour tester la sécurité": 1,
+    "PENTEST - Détection et contournement de firewall": 1,
     "PENTEST - Social engineering et sécurité humaine": 0,
     "PROGRAMMATION - Introduction à Python avancé": 0,
     "PROGRAMMATION - Programmation orientée objet en Java": 0,
@@ -3677,8 +3683,12 @@
     "PENTEST - Techniques d’escalade de privilèges": [
       "🚨 Escalade de privilèges : La technique ultime en pentest !"
     ],
-    "PENTEST - Utiliser Burp Suite pour tester la sécurité": [],
-    "PENTEST - Détection et contournement de firewall": [],
+    "PENTEST - Utiliser Burp Suite pour tester la sécurité": [
+      "✨ PENTEST - Utiliser Burp Suite pour tester la sécurité"
+    ],
+    "PENTEST - Détection et contournement de firewall": [
+      "🚨 Firewall pwned : le contournement ultime !"
+    ],
     "PENTEST - Social engineering et sécurité humaine": [],
     "PROGRAMMATION - Introduction à Python avancé": [],
     "PROGRAMMATION - Programmation orientée objet en Java": [],
