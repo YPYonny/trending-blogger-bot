@@ -497,7 +497,9 @@
     "3b01832dcb40bc4654acf24e430a12abb1dcaf02",
     "576b3c5fec9b57bf3f0a4dfdbfb2e21f72711fb4",
     "7f2314556ebec67d5ab12c9b32026d6c385acdb9",
-    "9eb80e98698e9ed60136f8346278472a2ce9bf07"
+    "9eb80e98698e9ed60136f8346278472a2ce9bf07",
+    "36719780e63f35dc0029e0e03af57efb34646a4d",
+    "fc39faea6d0da87d59cb5ff251eaa426c174fa57"
   ],
   "days": {
     "2026-04-05": [
@@ -1463,9 +1465,13 @@
     "2027-01-01": [
       "PENTEST - Utiliser Burp Suite pour tester la sécurité",
       "PENTEST - Détection et contournement de firewall"
+    ],
+    "2027-01-02": [
+      "PENTEST - Social engineering et sécurité humaine",
+      "PROGRAMMATION - Introduction à Python avancé"
     ]
   },
-  "cat_index": 498,
+  "cat_index": 500,
   "category_loops": {
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Comment protéger un compte Facebook contre le piratage": 1,
     "SÉCURITÉ INFORMATIQUE ET PROTECTION DES DONNÉES - Reconnaître et éviter les fausses pages Facebook (phishing)": 1,
@@ -1964,8 +1970,8 @@
     "PENTEST - Techniques d’escalade de privilèges": 1,
     "PENTEST - Utiliser Burp Suite pour tester la sécurité": 1,
     "PENTEST - Détection et contournement de firewall": 1,
-    "PENTEST - Social engineering et sécurité humaine": 0,
-    "PROGRAMMATION - Introduction à Python avancé": 0,
+    "PENTEST - Social engineering et sécurité humaine": 1,
+    "PROGRAMMATION - Introduction à Python avancé": 1,
     "PROGRAMMATION - Programmation orientée objet en Java": 0,
     "PROGRAMMATION - Créer des scripts automatisés en Bash": 0,
     "PROGRAMMATION - Développement web fullstack (HTML/CSS/JS)": 0,
@@ -3689,8 +3695,12 @@
     "PENTEST - Détection et contournement de firewall": [
       "🚨 Firewall pwned : le contournement ultime !"
     ],
-    "PENTEST - Social engineering et sécurité humaine": [],
-    "PROGRAMMATION - Introduction à Python avancé": [],
+    "PENTEST - Social engineering et sécurité humaine": [
+      "🚨 Le maillon faible de votre sécurité, c'est l'humain !"
+    ],
+    "PROGRAMMATION - Introduction à Python avancé": [
+      "🚀 Python Avancé : Le Guide Ultime 2025"
+    ],
     "PROGRAMMATION - Programmation orientée objet en Java": [],
     "PROGRAMMATION - Créer des scripts automatisés en Bash": [],
     "PROGRAMMATION - Développement web fullstack (HTML/CSS/JS)": [],
